@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+llama32_1b_weights/
+output/
+__pycache__/
+*.pyc
+*.ids
+*.bin

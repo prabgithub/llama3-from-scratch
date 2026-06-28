@@ -1,0 +1,11 @@
+# Core
+torch>=2.1.0
+numpy>=1.24.0
+
+# Weights & tokenizer loading
+safetensors>=0.4.0
+huggingface-hub>=0.20.0
+tokenizers>=0.19.0          # HF tokenizers (Rust-based, for tokenizer.json loading)
+
+# Parity verification only (not needed for inference/training)
+transformers>=4.40.0        # used ONLY in diagnose_*.py for reference comparison
